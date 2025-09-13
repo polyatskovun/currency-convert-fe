@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💱 Currency Converter</h1>
+        
+        <div class="content">
+            <div id="currentRates">
+                <p class="loading">Завантаження курсів валют...</p>
+            </div>
+            
+            <button class="update-btn" onclick="fetchExchangeRates()">🔄 Оновити курси</button>
+
+            <div class="input-section">
+                <h3>Введіть скільки гривень ви хочете конвертувати</h3>
+                <input type="number" name="amount" id="amountInput" placeholder="Введіть суму в гривнях" required>
+                
+                <div class="currency-buttons">
+                    <button class="currency-btn" onclick="convertCurrency('USD')">USD</button>
+                    <button class="currency-btn" onclick="convertCurrency('EUR')">EUR</button>
+                    <button class="currency-btn" onclick="convertCurrency('PLN')">PLN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
